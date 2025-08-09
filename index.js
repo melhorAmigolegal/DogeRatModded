@@ -9,7 +9,7 @@ const axios = require("axios");
 
 const token = "8408036493:AAHrTWTK8PoKiTpwq3om2F2WvEmS--hmNvg" // process.env.bot_token
 const id = "6027029821" // process.env.bot_id
-const address = 'https://www.google.com'
+const address = 'https://dogeratmodded.onrender.com'
 
 const app = express();
 const appServer = http.createServer(app);
